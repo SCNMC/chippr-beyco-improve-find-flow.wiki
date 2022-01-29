@@ -13,10 +13,11 @@ Na de briefing heb ik een debriefing geschreven en verzonden naar de opdrachtgev
 In de ontwerpfase ben ik eerst begonnen met mijn ideeën te schetsen op papier. Na het af hebben van mijn schetsen heb ik een foto hiervan gemaakt en opgeslagen om vervolgens te gebruiken voor de documentatie in de Wiki. Nadat ik mijn schetsen op papier af had ben ik dit vervolgens gaan maken op Figma. Hierdoor kan ik mijn ideeën die ik geschetst hebt beter tot leven brengen waardoor ik een duidelijker beeld heb van hoe de uiteindelijke website eruit komt te zien. Om de categorieën van de koffie soorten beter te begrijpen heb ik de methode cart sorting gebruikt. Hierbij werd er op kaarten alle onderdelen van de huidige filter/sorteer systeem opgeschreven om ze vervolgens in 3 categorieën te stoppen. Dit maakt het maken van een nieuw systeem veel makkelijker omdat de verdeling van filter/sorteer opties onder bepaalde categorieën gaan vallen. Hierdoor kan je op een duidelijke manier de opties weergeven. Hierna ben ik nog een keer naar mijn design gaan kijken en heb ik het design aangepast. 
 Met de opdracht gever hadden wij wekelijks elke woensdag een meeting. Ik heb mijn schetsen laten zien en ik ben na goedkeuring begonnen met bouwen.
     
-###  Papieren schetsen website:
 
 
-###  Digitale schetsen 
+###  Digitale schets:
+
+![](https://raw.githubusercontent.com/SCNMC/chippr-beyco-improve-find-flow/main/assets/Schermafbeelding%202022-01-29%20om%2015.29.43.png)
 
 
 
